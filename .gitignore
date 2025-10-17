@@ -1,0 +1,24 @@
+# System files
+.DS_Store
+
+# Keep .claude/sessions and commands, but exclude the ephemeral stuff
+.claude/debug/
+.claude/file-history/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+.claude/history.jsonl
+
+# Common build artifacts when trying things out
+node_modules/
+__pycache__/
+*.pyc
+target/
+dist/
+build/
+.venv/
+venv/
+
+# Environment files with secrets
+.env
+.env.local
